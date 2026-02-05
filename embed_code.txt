@@ -1,0 +1,9 @@
+Video URL:
+https://williamshak277.github.io/player/?list=https://raw.githubusercontent.com/williamshak277/babb4bcf933a0d8d/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://williamshak277.github.io/player/?list=https://raw.githubusercontent.com/williamshak277/babb4bcf933a0d8d/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng ([RedDeadEncode \ Tokumei \ JySzE] Signs And Songs): https://user-images.lasyhost.tech/subtitles/41d68270e2fd7d2e6959665d14367d3b.ass
+  - eng ([RedDeadEncode \ Tokumei \ JySzE] English): https://user-images.lasyhost.tech/subtitles/80cd83db0a6410b44ab1f67467c13cea.ass
